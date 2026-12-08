@@ -1,3 +1,8 @@
+## 0.2.6 - 2026-12-08
+- Added Swift Package Manager support for iOS while retaining CocoaPods support.
+- Included the iOS privacy manifest in both package managers.
+- BREAKING: Raised the minimum supported versions to Dart 3.11 and Flutter 3.41.
+
 ## 0.2.5 - 2026-10-01
 - Nev features
 

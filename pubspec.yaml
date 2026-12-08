@@ -1,12 +1,12 @@
 name: viva_wallet_pos
 description: This is a flutter plugin for Android and iOS integration with Viva Wallet POS Terminal.
-version: 0.2.5
+version: 0.2.6
 homepage: https://github.com/drigler/viva_wallet_pos
 
 
 environment:
-  sdk: ">=3.10.0 <4.0.0"
-  flutter: ">=3.38.0"
+  sdk: ">=3.11.0 <4.0.0"
+  flutter: ">=3.41.0"
 
 dependencies:
   flutter:
