@@ -42,6 +42,14 @@ flutter pub get
 
 ## Getting Started
 
+### iOS dependency managers
+
+The plugin supports Swift Package Manager and CocoaPods and requires iOS 13 or
+later, Dart 3.11 or later, and Flutter 3.41 or later. Flutter automatically selects
+the native package integration for your app. See Flutter's
+[Swift Package Manager guide](https://docs.flutter.dev/packages-and-plugins/swift-package-manager/for-app-developers)
+for app migration instructions.
+
 ### Using the library
 
 Please see the example project for basic usage.
